@@ -4,6 +4,28 @@ description: "New features, improvements, and fixes in Vibrai."
 rss: true
 ---
 
+<Update label="1.7.5" description="December 28, 2026">
+  Vibrai has moved to vibrai.io. If you are on 1.7.4 or earlier, update by hand once.
+
+  ## Vibrai is now at vibrai.io
+
+  We no longer control `vibrai.com`, so please don't follow old links to it. Downloads, docs, checkout and support have moved to `vibrai.io`, and support is now `support@vibrai.io`. Your licence and your projects are not affected.
+
+  ## On 1.7.4 or earlier? Update by hand once
+
+  Older builds look for updates at the old address, so `vibrai update` cannot find this release on its own. Do one of these:
+
+  - **Installer:** download the current version from [vibrai.io/download](https://vibrai.io/download) and install it over the old one.
+  - **Terminal:** run `VIBRAI_DOWNLOADS_URL=https://downloads.vibrai.io vibrai update`.
+  - **Homebrew:** run `brew update && brew upgrade vibrai`.
+
+  After that, updates work normally again.
+
+  ## MCP registry name
+
+  The registry entry is now `io.vibrai/vibrai`. It replaces `com.vibrai/vibrai`.
+</Update>
+
 <Update label="1.7.4" description="September 7, 2026">
   Two fixes: a mix profile now names the tracks it left alone, and `vibrai arrangement set-props` reports a lost connection the way every other command does.
 
