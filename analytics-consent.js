@@ -3,7 +3,7 @@
   window.__vibraiConsentInit = true;
 
   var CONSENT_KEY = 'vibrai_analytics_consent';
-  // Shared with vibrai.com (cssllcio/vibrai-com-web) rather than this site
+  // Shared with vibrai.io (cssllcio/vibrai-com-web) rather than this site
   // having its own stream — the property was only ever given one web data
   // stream, and creating a second one was decided against. GA4 still records
   // the originating hostname per event, so the two sites' traffic remains
