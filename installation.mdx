@@ -34,7 +34,7 @@ description: "Install the Vibrai CLI and connect the MCP server."
     Next: [connect Claude Desktop](#connect-the-mcp-server) and [load the device into your Live set](#load-the-device-into-your-live-set).
 
     <Note>
-      Upgrading from a build older than 1.6.4? It checks an old location and always says "up to date". Reinstall once from [vibrai.io/download](https://vibrai.io/download); `vibrai update` works normally after that.
+      Upgrading from 1.7.4 or earlier? Those builds look for updates at an old address, so they can't find new versions. Reinstall once from [vibrai.io/download](https://vibrai.io/download); `vibrai update` works normally after that.
     </Note>
   </Tab>
   <Tab title="Windows">
@@ -219,20 +219,25 @@ Vibrai updates itself in place — the CLI binary, the Max for Live device, and 
 vibrai update --check
 
 # Download, verify (SHA-256), and apply the latest release
-vibrai update --yes
+sudo vibrai update --yes
 
 # Roll back to the previously installed binary
-vibrai update --rollback
+sudo vibrai update --rollback
 ```
 
 ```text MCP (Claude Desktop)
 Ask Claude:
 
   Check for a Vibrai update.            (calls update — report only)
-  Update Vibrai to the latest version.  (calls update with apply=true)
 ```
 
 </CodeGroup>
+
+<Note>
+  The macOS installer puts Vibrai in a folder that only an administrator can change. That is why applying an update or rolling back needs `sudo`, which asks for your Mac password. Checking for an update does not. Claude can check for you, but it can't enter that password, so apply the update in Terminal.
+
+  Installed with Homebrew? Run `brew update && brew upgrade vibrai` instead, without `sudo`.
+</Note>
 
 <Note>
   If Ableton Live is open during an update, the device and remote-script changes take effect after you restart Live.

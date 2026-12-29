@@ -217,10 +217,10 @@ description: "Common issues and fixes."
     Roll back to the binary you had before the last update:
 
     ```bash
-    vibrai update --rollback
+    sudo vibrai update --rollback
     ```
 
-    To check for an update without applying it, use `vibrai update --check`; to apply non-interactively, use `vibrai update --yes`. Updates cover the CLI, the M4L device, and the Python remote script — restart Live afterward so the device and script changes load. The MCP server binary updates through Claude Desktop's extension manager, not `vibrai update`. From MCP, the `update` tool reports availability by default and applies when called with `apply=true` (it also supports `rollback`).
+    To check for an update without applying it, use `vibrai update --check`; to apply non-interactively, use `sudo vibrai update --yes`. Updates cover the CLI, the M4L device, and the Python remote script — restart Live afterward so the device and script changes load. The MCP server binary updates through Claude Desktop's extension manager, not `vibrai update`. From MCP, the `update` tool reports availability by default and applies when called with `apply=true` (it also supports `rollback`). If you used the macOS installer, apply and roll back in Terminal instead: both need `sudo`, which the MCP server can't use.
   </Accordion>
 </AccordionGroup>
 
